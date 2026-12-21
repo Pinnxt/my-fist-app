@@ -72,7 +72,7 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
         st.error(f"❌ ข้อ 1: ยังไม่ถูกต้อง (คุณตอบ '{u_ans1}')")
 
     # ตรวจข้อ 2
-    if u_ans2 == "fish":
+    if u_ans2 == "ruler":
         st.success("✅ ข้อ 2: ถูกต้อง")
         score += 1
     else:
@@ -97,7 +97,7 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
     else:
         st.error(f"❌ ข้อ 5: ยังไม่ถูกต้อง (คุณตอบ '{u_ans5}')")
     # ตรวจข้อ 6
-    if u_ans6 == "ruler":
+    if u_ans6 == "fish":
         st.success("✅ ข้อ 6: ถูกต้อง")
         score += 1
     else:
@@ -131,7 +131,7 @@ def show_result_dialog(ans1, ans2, ans3, ans4, ans5, ans6, ans7, ans8, ans9, ans
 
     st.info(f"🏆 ได้คะแนนรวม: {score} คะแนน")
 
-    if score == 2:
+    if score == 5:
         st.success("🎉 You win!")
     else:
         st.error("💀 You lose!")
