@@ -184,7 +184,7 @@ ans7 = st.text_input(
     value=st.session_state.ans7_val,
 )
 ans8 = st.text_input(
-    "ข้อ 8: I have to  `"L _ p _ o _`. 💻",
+    "ข้อ 8: I have to `L _ p _ o _`. 💻",
     value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
