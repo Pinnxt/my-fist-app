@@ -8,6 +8,22 @@ if "ans1_val" not in st.session_state:
     st.session_state.ans1_val = ""
 if "ans2_val" not in st.session_state:
     st.session_state.ans2_val = ""
+if "ans3_val" not in st.session_state:
+    st.session_state.ans3_val = ""
+if "ans4_val" not in st.session_state:
+    st.session_state.ans4_val = ""
+if "ans5_val" not in st.session_state:
+    st.session_state.ans5_val = ""
+if "ans6_val" not in st.session_state:
+    st.session_state.ans6_val = ""
+if "ans7_val" not in st.session_state:
+    st.session_state.ans7_val = ""
+if "ans8_val" not in st.session_state:
+    st.session_state.ans8_val = ""
+if "ans9_val" not in st.session_state:
+    st.session_state.ans9_val = ""
+if "ans10_val" not in st.session_state:
+    st.session_state.ans10_val = ""
 
 
 
@@ -128,7 +144,7 @@ st.button("🎮 เริ่มเล่นเกม", on_click=reset_game)
 
 # 2. แถบแสดงเวลานับถอยหลัง
 if "start" in st.session_state and not st.session_state.get("is_ended", False):
-    time_left = int(30 - (time.time() - st.session_state.start))
+    time_left = int(90 - (time.time() - st.session_state.start))
 
     if time_left > 0:
         st.error(f"⏳ เหลือเวลา: {time_left} วินาที")
