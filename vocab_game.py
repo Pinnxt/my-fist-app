@@ -144,19 +144,19 @@ ans1 = st.text_input(
     value=st.session_state.ans1_val,
 )
 ans2 = st.text_input(
-    "ข้อ 2: Cats love to eat `R _ l _ r`. 📏",
+    "ข้อ 2: I want buy `R _ l _ r`. 📏",
     value=st.session_state.ans2_val,
 )
 ans3 = st.text_input(
-    "ข้อ 3: Cats love to eat `B _ _ e b e _ _ y`. 🫐",
+    "ข้อ 3: Mother love to eat `B _ _ e b e _ _ y`. 🫐",
     value=st.session_state.ans3_val,
 )
 ans4 = st.text_input(
-    "ข้อ 4: Cats love to eat `C _ r`. 🚗",
+    "ข้อ 4: Katy wasn't drive  `C _ r`. 🚗",
     value=st.session_state.ans4_val,
 )
 ans5 = st.text_input(
-    "ข้อ 5: Cats love to eat `C _ e _ _ y`. 🍒",
+    "ข้อ 5: sister like  `C _ e _ _ y`. 🍒",
     value=st.session_state.ans5_val,
 )
 ans6 = st.text_input(
@@ -164,19 +164,19 @@ ans6 = st.text_input(
     value=st.session_state.ans6_val,
 )
 ans7 = st.text_input(
-    "ข้อ 7: Cats love to eat `_ e _ c h`. 🍑 ",
+    "ข้อ 7: mack like to `_ e _ c h`. 🍑 ",
     value=st.session_state.ans7_val,
 )
 ans8 = st.text_input(
-    "ข้อ 8: Cats love to eat `"L _ p _ o _`. 💻",
+    "ข้อ 8: I have to  `"L _ p _ o _`. 💻",
     value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
-    "ข้อ 9: Cats love to eat `L _ m _ n`. 🍋",
+    "ข้อ 9: My name is  `L _ m _ n`. 🍋",
     value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
-    "ข้อ 10: Cats love to eat `B_ l_ _ n`. 🎈",
+    "ข้อ 10: jame don't like `B_ l_ _ n`. 🎈",
     value=st.session_state.ans10_val,
 )
 
