@@ -160,7 +160,7 @@ ans1 = st.text_input(
     value=st.session_state.ans1_val,
 )
 ans2 = st.text_input(
-    "ข้อ 2: I want buy `R _ l _ r`. 📏",
+    "ข้อ 2: I want buy `r _ l _ r`. 📏",
     value=st.session_state.ans2_val,
 )
 ans3 = st.text_input(
@@ -188,7 +188,7 @@ ans8 = st.text_input(
     value=st.session_state.ans8_val,
 )
 ans9 = st.text_input(
-    "ข้อ 9: My name is  `L _ m _ n`. 🍋",
+    "ข้อ 9: My name is  `l _ m _ n`. 🍋",
     value=st.session_state.ans9_val,
 )
 ans10 = st.text_input(
